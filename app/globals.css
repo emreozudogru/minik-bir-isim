@@ -1,0 +1,61 @@
+*{box-sizing:border-box}
+body{margin:0;color:#193e51;background:linear-gradient(#a7dcf1,#e2f5f8 46%,#fff3d9 78%) fixed;font:1rem/1.5 "Trebuchet MS",Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;background:url(/valley.svg) center bottom/100% 100% no-repeat;z-index:-1}
+main{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;padding:75px 20px 62px}
+.brand,strong{font:bold 1.4rem Georgia,serif}
+.brand{position:absolute;top:25px;left:4%}
+.brand span{color:#dd6048;font:1.7rem Arial;vertical-align:middle}
+section{width:min(100%,660px);animation:appear .5s ease}
+.bear{height:clamp(126px,22svh,220px);transform:rotate(6deg)}
+h1{font: bold clamp(2.4rem,5vw,4.4rem)/1.08 Georgia,serif;letter-spacing:-.05em;margin:10px 0 14px}
+p{font-size:1.125rem;margin:0 auto 24px;max-width:490px;color:#345567}
+form{width:min(100%,410px);margin:auto;text-align:left;padding:24px 28px 16px;border-radius:26px;background:#fffdf6;box-shadow:0 12px 34px #254f6421,0 3px 0 #e6e2cf}
+label{display:flex;justify-content:space-between;font-weight:bold;align-items:center}
+small,aside,.note{font:normal .93rem/1.5 Arial,sans-serif;color:#48606a}
+button,input{width:100%;border-radius:14px;font:inherit;padding:14px 16px}
+input{background:white;border:1px solid #cddad9;margin:9px 0 16px;color:inherit}
+button{border:0;background:#c74c32;color:white;font-weight:bold;cursor:pointer;box-shadow:0 4px #9d3926;transition:.15s}
+button:hover{filter:brightness(1.06);transform:translateY(-2px)}
+button:active{transform:translateY(2px)}
+button:disabled{cursor:wait}
+.skip{background:none;color:#35566b;box-shadow:none;font-size:.95rem;padding-bottom:2px;margin-top:4px}
+.skip:hover{text-decoration:underline}
+aside{display:inline-block;margin-top:19px;padding:4px 14px;background:#fffdf6ed;border-radius:30px;white-space:pre;font-weight:bold}
+.choices{display:flex;gap:22px;position:relative;margin:30px auto 4px;animation:appear .25s ease}
+.choices button{background:#fffdf6;color:#193e51;box-shadow:0 6px #e1daca,0 14px 32px #254f6426;font:bold clamp(2rem,4vw,3.3rem) Georgia;padding:42px 0;border-radius:25px}
+.choices button:hover{background:#fff2df}
+.choices small{display:block;font-size:1.2rem;margin-top:6px}
+em{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#204c5d;color:white;border-radius:100%;font:italic 1rem/54px Georgia;width:54px;pointer-events:none}
+progress{display:block;margin:12px auto;accent-color:#c74c32;width:60%;height:10px}
+.note{background:#fffdf6ed;border-radius:15px;padding:6px 12px}
+article{margin:5vh auto;width:min(94%,750px);background:#fffdf6;padding:4%;border-radius:26px}
+article h1{font-size:2.3rem}
+table{width:100%;border-collapse:collapse;text-align:right}
+td,th{padding:10px 2px;border-bottom:1px solid #dae4df}
+td:first-child,th:first-child{text-align:left}
+@keyframes appear{from{opacity:.3;transform:translateY(6px)}}
+@media(max-width:700px){body:before{background-size:155% 100%}.brand{left:0;width:100%;top:15px;font-size:1.15rem}main{padding:56px 16px 44px}.wide{display:none}p{font-size:1rem;margin-bottom:18px}.choices{flex-direction:column;gap:14px}.choices button{padding:22px 0}.bear{height:15svh}form{padding:19px}article{font-size:.9rem}aside{margin-top:13px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+summary{font-weight:bold;cursor:pointer;padding:12px 0}
+.voter{display:grid;grid-template-columns:1fr 1.4fr;gap:12px;border-top:1px solid #dceafa;padding:12px 0;overflow-wrap:anywhere}
+.voter span:last-child{text-align:right;font-weight:bold;color:#275aad}
+.voter small{display:block}
+.voter span:last-child{color:#193e51}
+.info{display:block;font-size:.86rem;margin:-6px 0 13px}
+.cookie-panel{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:10;width:min(calc(100% - 28px),620px);margin:0;white-space:normal;text-align:left;padding:16px 18px;background:#fffdf6;border:1px solid #d3dfdc;box-shadow:0 6px 40px #193e5140;border-radius:18px}
+.cookie-panel p{font-size:.9rem;margin:7px 0 12px;max-width:none}
+.cookie-panel div{display:flex;gap:10px;margin-bottom:9px}
+.cookie-panel button{font-size:.9rem;box-shadow:none;border:1px solid #be6d52;padding:10px 5px}
+.cookie-panel button:first-child{background:#fffdf6;color:#803d2c}
+.cookie-panel small{font-size:.8rem}
+.cookie-settings{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);width:auto;padding:4px 10px;background:#fffdf6;color:#345567;box-shadow:none;font-size:.8rem}
+.cookie-settings:hover,.cookie-settings:active{transform:translateX(-50%)}
+
+main:has(.privacy-note){grid-template-rows:1fr auto;padding-bottom:12px;gap:28px}
+.privacy-note{width:min(100%,640px);font:normal .8125rem/1.45 Arial,sans-serif;color:#294955;background:#fffdf6f2;border-radius:12px;padding:6px 13px;text-align:center}
+@font-face{font-family:Fraunces;src:url(/Fraunces700.woff) format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:Nunito;src:url(/Nunito400.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url(/Nunito700.woff) format('woff');font-weight:700;font-display:swap}
+body,small,aside,.note,.privacy-note{font-family:Nunito,Arial,sans-serif}
+.brand,strong,h1,.choices button{font-family:Fraunces,Georgia,serif;letter-spacing:-.035em}
+.choices button{font-size:clamp(2rem,3.6vw,3rem)}

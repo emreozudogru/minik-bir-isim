@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 326 225">
+<defs>
+<linearGradient id="moon" x2="0" y2="1"><stop stop-color="#fff0ac"/><stop offset="1" stop-color="#ffbf59"/></linearGradient>
+<radialGradient id="fur" cx=".42" cy=".3" r=".75"><stop stop-color="#fdd6a3"/><stop offset="1" stop-color="#c17b46"/></radialGradient>
+<path id="star" d="M0-13Q2-16 6-6L15-4Q17-3 10 4L11 13Q11 16 0 10Q-12 16-11 12L-9 4Q-19-5-14-5L-5-6Z" fill="#ffcd61"/>
+</defs>
+<use href="#star" x="50" y="95"/><use href="#star" x="251" y="48"/><use href="#star" transform="translate(284 113) scale(.62)"/>
+<path d="M157 7C36 19 38 190 150 203Q234 218 262 130C161 194 98 80 157 7" fill="url(#moon)" stroke="#ffda81" stroke-width="3"/>
+<path d="M97 122Q104 132 111 122" fill="none" stroke="#8c592c" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="97" cy="134" rx="9" ry="4" fill="#f89b75"/>
+<g transform="rotate(9 184 128)">
+<ellipse cx="200" cy="166" rx="56" ry="39" fill="#5794db"/>
+<g fill="url(#fur)"><circle cx="139" cy="87" r="22"/><circle cx="220" cy="87" r="22"/></g>
+<g fill="#b57245"><circle cx="139" cy="87" r="13"/><circle cx="220" cy="87" r="13"/></g>
+<ellipse cx="180" cy="116" rx="54" ry="46" fill="url(#fur)"/>
+<path fill="#548be0" d="M134 87Q140 11 219 43Q239 52 239 73Q221 58 215 88Z"/>
+<path d="M154 66Q165 40 194 45" stroke="#8fc6ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="241" cy="73" r="13" fill="white"/>
+<rect x="131" y="73" width="88" height="19" rx="9" fill="#eaf7ff"/>
+<ellipse cx="180" cy="136" rx="22" ry="18" fill="#ffe9c9"/>
+<path d="M150 114q7 10 15 0m30 0q7 10 15 0M180 132v6q-6 6-10 0m10 0q6 6 10 0" stroke="#523322" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M172 127q8-5 16 0q0 5-8 8q-8-3-8-8" fill="#583625"/>
+<g fill="#ee9675"><ellipse cx="146" cy="128" rx="9" ry="5"/><ellipse cx="214" cy="128" rx="9" ry="5"/></g></g>
+<path d="M30 200Q11 163 65 166Q89 124 137 163Q156 147 182 165Q215 144 238 164Q283 134 295 173Q333 207 271 210Q66 225 30 200" fill="#d5eaff"/>
+<path d="M18 191Q14 158 62 160Q89 120 137 157Q156 141 182 159Q215 138 238 158Q283 128 295 167Q333 201 271 204Q55 219 18 191" fill="#fffefa"/>
+<g fill="url(#fur)"><ellipse cx="141" cy="162" rx="22" ry="16"/><ellipse cx="212" cy="163" rx="22" ry="16"/></g>
+<use href="#star" transform="translate(253 174) scale(.7)"/>
+</svg>

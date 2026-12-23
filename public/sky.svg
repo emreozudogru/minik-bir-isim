@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
+<defs>
+<path id="s" d="M0-29Q5-32 13-13L33-9Q38-5 21 9L24 29Q23 35 0 22Q-26 35-24 26L-20 8Q-40-10-30-11L-11-13Z" fill="#ffda82" stroke="#fff1bf" stroke-width="3"/>
+<g id="fluff"><path d="M0 85Q-8 35 63 37C69-35 180-56 205 19Q262-5 280 52Q341 43 349 85Z" fill="white"/></g>
+<path id="layer" d="M0 0Q95-40 147 48Q231 16 294 112Q400 82 469 164Q574 133 633 215Q724 155 816 208Q880 152 967 171Q1028 93 1128 119Q1190 30 1280 57Q1337-39 1440-7V400H0Z"/>
+</defs>
+<g stroke="#fff" stroke-width="2" stroke-dasharray="6 5"><path d="M210 0v188M310 0v104M1180 0v188M1290 0v94"/></g>
+<use href="#s" transform="translate(210 190) rotate(11)"/><use href="#s" transform="translate(310 104) scale(.64)"/><use href="#s" transform="translate(1180 188) scale(.72)"/><use href="#s" transform="translate(1290 96) rotate(-11)"/>
+<g opacity=".62"><use href="#fluff" transform="translate(-85 293)"/><use href="#fluff" transform="translate(1180 310) scale(.94)"/><use href="#fluff" transform="translate(320 420) scale(.4)"/><use href="#fluff" transform="translate(1030 485) scale(.42)"/></g>
+<use href="#layer" y="585" fill="#93bfea"/><use href="#layer" y="631" fill="#b4d6fa"/><use href="#layer" y="679" fill="#d4eaff"/><use href="#layer" y="740" fill="#f8fcff"/>
+<use href="#s" transform="translate(191 733) rotate(-14) scale(.68)"/><use href="#s" transform="translate(1227 735) rotate(16) scale(.84)"/>
+</svg>
